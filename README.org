@@ -4,6 +4,6 @@ Easy interface to connect with multiple LLM providers
 
 |---------+--------------------------------------------------|
 | source  | git:https://github.com/quasi/cl-llm-provider.git |
-| commit  | 05026a1                                          |
+| commit  | 8937745                                          |
 | systems | cl-llm-provider                                  |
 |---------+--------------------------------------------------|
